@@ -1,0 +1,68 @@
+# Environment and secrets - NEVER commit these
+.env
+.env.local
+.env.*.local
+
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+flutter_bootstrap.dart
+*.iml
+.idea/
+.vscode/
+*.lock
+
+# Android
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/local.properties
+android/key.properties
+**/*.jks
+**/*.keystore
+google-services.json
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner.xcworkspace/xcshareddata/ioscmakefiles/
+ios/Flutter/App.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Flutter/flutter_export_environment.sh
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+GoogleService-Info.plist
+
+# macOS
+macos/Pods/
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Platform build outputs
+*.apk
+*.aab
+*.ipa
+*.app
+
+# Miscellaneous
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# Coverage
+coverage/
+
+# Pubspec lock (optional - some projects commit this)
+pubspec.lock
